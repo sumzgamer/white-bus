@@ -1,0 +1,216 @@
+{
+    "Mumbai": {
+      "boardingPoints": [
+        { "name": "Dadar", "location": "Dadar East" },
+        { "name": "Bandra", "location": "Bandra West" },
+        { "name": "Panvel", "location": "Panvel Junction" },
+        { "name": "Thane", "location": "Thane Station" },
+        { "name": "Borivali", "location": "Borivali West" },
+        { "name": "Vashi", "location": "Vashi Naka" },
+        { "name": "Kalyan", "location": "Kalyan Station" }
+      ]
+    },
+    "Pune": {
+      "boardingPoints": [
+        { "name": "Shivaji Nagar", "location": "Pune Station" },
+        { "name": "Hinjewadi", "location": "Hinjewadi IT Park" },
+        { "name": "Wakad", "location": "Wakad Chowk" },
+        { "name": "Pimpri", "location": "Pimpri Chinchwad" },
+        { "name": "Kothrud", "location": "Kothrud Depot" },
+        { "name": "Swargate", "location": "Swargate Bus Stand" }
+      ]
+    },
+    "Delhi": {
+      "boardingPoints": [
+        { "name": "Kashmere Gate", "location": "ISBT Kashmere Gate" },
+        { "name": "Dhaula Kuan", "location": "Dhaula Kuan Metro" },
+        { "name": "Anand Vihar", "location": "ISBT Anand Vihar" },
+        { "name": "Sarai Kale Khan", "location": "ISBT Sarai Kale Khan" },
+        { "name": "Majnu Ka Tilla", "location": "Majnu Ka Tilla Stop" },
+        { "name": "Noida", "location": "Noida Sector 18" }
+      ]
+    },
+    "Bangalore": {
+      "boardingPoints": [
+        { "name": "Majestic", "location": "Majestic Bus Stand" },
+        { "name": "Electronic City", "location": "Electronic City Phase 1" },
+        { "name": "Whitefield", "location": "Whitefield ITPL" },
+        { "name": "Yeshwanthpur", "location": "Yeshwanthpur Junction" },
+        { "name": "Kengeri", "location": "Kengeri Satellite Town" }
+      ]
+    },
+    "Goa": {
+      "boardingPoints": [
+        { "name": "Panjim", "location": "Panjim Bus Stand" },
+        { "name": "Calangute", "location": "Calangute Beach" },
+        { "name": "Margao", "location": "Margao Station" },
+        { "name": "Mapusa", "location": "Mapusa Market" }
+      ]
+    },
+    "Jaipur": {
+      "boardingPoints": [
+        { "name": "Sindhi Camp", "location": "Sindhi Camp Bus Stand" },
+        { "name": "Station", "location": "Jaipur Railway Station" },
+        { "name": "Ajmer Road", "location": "Ajmer Road" }
+      ]
+    },
+    "Chennai": {
+      "boardingPoints": [
+        { "name": "CMBT", "location": "Koyambedu Bus Stand" },
+        { "name": "T Nagar", "location": "T Nagar Bus Stop" },
+        { "name": "Guindy", "location": "Guindy Station" }
+      ]
+    },
+    "Hyderabad": {
+      "boardingPoints": [
+        { "name": "MGBS", "location": "Mahatma Gandhi Bus Station" },
+        { "name": "Gachibowli", "location": "Gachibowli DLF" },
+        { "name": "LB Nagar", "location": "LB Nagar Metro" }
+      ]
+    },
+    "Nashik": {
+      "boardingPoints": [
+        { "name": "CBS", "location": "CBS Nashik" },
+        { "name": "Satpur", "location": "Satpur MIDC" }
+      ]
+    },
+    "Shirdi": {
+      "boardingPoints": [
+        { "name": "Shirdi", "location": "Shirdi Bus Stand" }
+      ]
+    },
+    "Ahmedabad": {
+      "boardingPoints": [
+        { "name": "Paldi", "location": "Paldi Stop" },
+        { "name": "Maninagar", "location": "Maninagar Stop" },
+        { "name": "SG Highway", "location": "SG Highway Stop" }
+      ]
+    },
+    "Indore": {
+      "boardingPoints": [
+        { "name": "Gangwal", "location": "Gangwal Bus Stand" },
+        { "name": "Vijay Nagar", "location": "Vijay Nagar Stop" }
+      ]
+    },
+    "Surat": {
+      "boardingPoints": [
+        { "name": "Surat", "location": "Surat Bus Stand" },
+        { "name": "Udhna", "location": "Udhna Stop" }
+      ]
+    },
+    "Agra": {
+      "boardingPoints": [
+        { "name": "Agra Cantt", "location": "Agra Cantt Station" },
+        { "name": "Sikandra", "location": "Sikandra Stop" }
+      ]
+    },
+    "Chandigarh": {
+      "boardingPoints": [
+        { "name": "ISBT 17", "location": "Sector 17 ISBT" },
+        { "name": "ISBT 43", "location": "Sector 43 ISBT" }
+      ]
+    },
+    "Dehradun": {
+      "boardingPoints": [
+        { "name": "Dehradun", "location": "Dehradun Bus Stand" }
+      ]
+    },
+    "Manali": {
+      "boardingPoints": [
+        { "name": "Manali", "location": "Manali Mall Road" }
+      ]
+    },
+    "Mysore": {
+      "boardingPoints": [
+        { "name": "Mysore", "location": "Mysore Bus Stand" }
+      ]
+    },
+    "Coimbatore": {
+      "boardingPoints": [
+        { "name": "Gandhipuram", "location": "Gandhipuram Bus Stand" }
+      ]
+    },
+    "Amritsar": {
+      "boardingPoints": [
+        { "name": "Amritsar", "location": "Amritsar Bus Stand" }
+      ]
+    },
+    "Shimla": {
+      "boardingPoints": [
+        { "name": "Shimla", "location": "Shimla Bus Stand" }
+      ]
+    },
+    "Mangalore": {
+      "boardingPoints": [
+        { "name": "Mangalore", "location": "Mangalore Bus Stand" }
+      ]
+    },
+    "Ooty": {
+      "boardingPoints": [
+        { "name": "Ooty", "location": "Ooty Bus Stand" }
+      ]
+    },
+    "Vijayawada": {
+      "boardingPoints": [
+        { "name": "Vijayawada", "location": "Vijayawada Bus Stand" }
+      ]
+    },
+    "Kolhapur": {
+      "boardingPoints": [
+        { "name": "Kolhapur", "location": "Kolhapur Bus Stand" }
+      ]
+    },
+    "Aurangabad": {
+      "boardingPoints": [
+        { "name": "Aurangabad", "location": "Aurangabad Bus Stand" }
+      ]
+    },
+    "Lucknow": {
+      "boardingPoints": [
+        { "name": "Lucknow", "location": "Charbagh Bus Stand" }
+      ]
+    },
+    "Haridwar": {
+      "boardingPoints": [
+        { "name": "Haridwar", "location": "Haridwar Bus Stand" }
+      ]
+    },
+    "Pondicherry": {
+      "boardingPoints": [
+        { "name": "Pondicherry", "location": "Pondicherry Bus Stand" }
+      ]
+    },
+    "Tirupati": {
+      "boardingPoints": [
+        { "name": "Tirupati", "location": "Tirupati Bus Stand" }
+      ]
+    },
+    "Lonavala": {
+      "boardingPoints": [
+        { "name": "Lonavala", "location": "Lonavala Bus Stand" }
+      ]
+    },
+    "Rajkot": {
+      "boardingPoints": [
+        { "name": "Rajkot", "location": "Rajkot Bus Stand" }
+      ]
+    },
+    "Kochi": {
+      "boardingPoints": [
+        { "name": "Ernakulam", "location": "Ernakulam Bus Stand" },
+        { "name": "Kakkanad", "location": "Kakkanad Stop" }
+      ]
+    },
+    "Nagpur": {
+      "boardingPoints": [
+        { "name": "Nagpur", "location": "Nagpur Bus Stand" },
+        { "name": "Sitabuldi", "location": "Sitabuldi Stop" }
+      ]
+    },
+    "Visakhapatnam": {
+      "boardingPoints": [
+        { "name": "Vizag", "location": "Vizag Bus Stand" },
+        { "name": "Madhurawada", "location": "Madhurawada Stop" }
+      ]
+    }
+}
